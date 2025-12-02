@@ -550,6 +550,18 @@
         }
     },
     {
+        "DisplayName": "Additional Command Line Arguments",
+        "Category": "Barotrauma:stadia_controller",
+        "Subcategory": "Server:dns:1",
+        "Description": "Specifies additional command line arguments (anything that begins with a - ) that are not otherwise set by AMP. Use with care",
+        "Keywords": "custom,server,arguments,parameters",
+        "FieldName": "CustomArgs",
+        "InputType": "text",
+        "ParamFieldName": "CustomArgs",
+        "DefaultValue": "",
+        "EnumValues": {}
+    },
+    {
         "DisplayName": "Play Style",
         "Category": "Barotrauma:stadia_controller",
         "Subcategory": "Gameplay:joystick:2",
